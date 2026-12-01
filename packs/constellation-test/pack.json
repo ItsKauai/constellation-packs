@@ -109,6 +109,22 @@
             "version": "31.18.0.118"
         },
         {
+            "file": "MouseTweaks-neoforge-mc26.3-2.31.jar",
+            "id": "mouse-tweaks",
+            "name": "Mouse Tweaks",
+            "sha1": "de224d4e3c270b749345c3a6703b51336a3ce5d3",
+            "side": "client",
+            "size": 74133,
+            "source": {
+                "page": "https://modrinth.com/mod/mouse-tweaks",
+                "project": "aC3cM3Vq",
+                "type": "modrinth",
+                "version": "f4tPRGDq"
+            },
+            "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/f4tPRGDq/MouseTweaks-neoforge-mc26.3-2.31.jar",
+            "version": "26.3-2.31-neoforge"
+        },
+        {
             "file": "NovaWeather-26.3-neoforge-0.1.0.jar",
             "id": "novaweather-26.3-neoforge-0.1.0",
             "name": "NovaWeather-26.3-neoforge-0.1.0",
@@ -137,6 +153,6 @@
         }
     ],
     "name": "Constellation Test",
-    "revision": 7,
-    "updated": "2026-12-01T17:49:46Z"
+    "revision": 8,
+    "updated": "2026-12-01T17:57:56Z"
 }
