@@ -77,22 +77,6 @@
             "version": "9.0.0-neoforge"
         },
         {
-            "file": "iris-neoforge-1.11.7+mc26.3.jar",
-            "id": "iris",
-            "name": "Iris Shaders",
-            "sha1": "57cbbd1f58b6226c633520541c1a3ae57c019373",
-            "side": "client",
-            "size": 2804761,
-            "source": {
-                "page": "https://modrinth.com/mod/iris",
-                "project": "YL57xq9U",
-                "type": "modrinth",
-                "version": "Ag5S66CF"
-            },
-            "url": "https://cdn.modrinth.com/data/YL57xq9U/versions/Ag5S66CF/iris-neoforge-1.11.7%2Bmc26.3.jar",
-            "version": "1.11.7+26.3-neoforge"
-        },
-        {
             "file": "jei-26.3-neoforge-31.18.0.118.jar",
             "id": "jei",
             "name": "Just Enough Items (JEI)",
@@ -109,6 +93,22 @@
             "version": "31.18.0.118"
         },
         {
+            "file": "mezz_config-26.3-neoforge-0.7.1-standalone.jar",
+            "id": "mezzconfig",
+            "name": "MezzConfig",
+            "sha1": "2f529d7602ea309bc547d0822eff58db44529b49",
+            "side": "both",
+            "size": 347265,
+            "source": {
+                "page": "https://modrinth.com/mod/mezzconfig",
+                "project": "7tEfOcA7",
+                "type": "modrinth",
+                "version": "Y5gRtxs4"
+            },
+            "url": "https://cdn.modrinth.com/data/7tEfOcA7/versions/Y5gRtxs4/mezz_config-26.3-neoforge-0.7.1-standalone.jar",
+            "version": "0.7.1"
+        },
+        {
             "file": "MouseTweaks-neoforge-mc26.3-2.31.jar",
             "id": "mouse-tweaks",
             "name": "Mouse Tweaks",
@@ -123,17 +123,6 @@
             },
             "url": "https://cdn.modrinth.com/data/aC3cM3Vq/versions/f4tPRGDq/MouseTweaks-neoforge-mc26.3-2.31.jar",
             "version": "26.3-2.31-neoforge"
-        },
-        {
-            "file": "NovaWeather-26.3-neoforge-0.1.0.jar",
-            "id": "novaweather-26.3-neoforge-0.1.0",
-            "name": "NovaWeather-26.3-neoforge-0.1.0",
-            "sha1": "9d9665ed92e8269a746ab31dd90083d6fd0ddc3a",
-            "side": "both",
-            "size": 38796101,
-            "source": {
-                "type": "host"
-            }
         },
         {
             "file": "sodium-neoforge-0.9.3-beta.5+mc26.3.jar",
@@ -153,6 +142,6 @@
         }
     ],
     "name": "Constellation Test",
-    "revision": 8,
-    "updated": "2026-12-01T17:57:56Z"
+    "revision": 9,
+    "updated": "2026-12-01T18:20:50Z"
 }
