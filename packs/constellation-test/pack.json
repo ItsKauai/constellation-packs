@@ -29,6 +29,22 @@
             "version": "26.3.159+neoforge"
         },
         {
+            "file": "Clumps-neoforge-26.3-26.3.2.jar",
+            "id": "clumps",
+            "name": "Clumps",
+            "sha1": "aeb6689f2f3840021a8af0b02248ece388d262ab",
+            "side": "both",
+            "size": 18766,
+            "source": {
+                "page": "https://modrinth.com/mod/clumps",
+                "project": "Wnxd13zP",
+                "type": "modrinth",
+                "version": "kV095inH"
+            },
+            "url": "https://cdn.modrinth.com/data/Wnxd13zP/versions/kV095inH/Clumps-neoforge-26.3-26.3.2.jar",
+            "version": "26.3.2"
+        },
+        {
             "file": "entityculling-neoforge-1.12.1-mc26.3.jar",
             "id": "entityculling",
             "name": "Entity Culling",
@@ -121,6 +137,6 @@
         }
     ],
     "name": "Constellation Test",
-    "revision": 6,
-    "updated": "2026-11-20T01:16:35Z"
+    "revision": 7,
+    "updated": "2026-12-01T17:49:46Z"
 }
